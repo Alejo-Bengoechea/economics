@@ -1,0 +1,162 @@
+.configuration {
+  display: grid;
+  grid-template-columns: 175px minmax(0, 1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.configuration-nav {
+  padding: 8px;
+  display: grid;
+  gap: 4px;
+}
+.configuration-nav button {
+  padding: 10px 12px;
+  justify-content: flex-start;
+  border-radius: 8px;
+  font-size: 0.88rem;
+}
+.configuration-nav button[aria-current] {
+  background: var(--tint);
+  color: var(--brand);
+  font-weight: 620;
+}
+.configuration-nav button:hover {
+  background: var(--tint);
+}
+.configuration-content {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+}
+.configuration-content > .split {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.configuration-form {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.configuration-form p,
+.configuration-form .error,
+.configuration-actions {
+  grid-column: 1/-1;
+}
+.configuration-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.configuration-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-direction: row;
+}
+.configuration-group-list {
+  margin-top: 20px;
+  display: grid;
+  gap: 8px;
+}
+.configuration-group-list h3 {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.configuration-group {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 4px 12px;
+}
+.configuration-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+.configuration-row > :first-child {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.configuration-category {
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  padding-left: 12px;
+}
+.category-workspace {
+  display: grid;
+  grid-template-columns: minmax(145px, 1fr) minmax(0, 2.4fr);
+  gap: 16px;
+}
+.category-groups,
+.category-results {
+  max-height: min(450px, 55vh);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.category-groups {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+}
+.category-groups section + section {
+  margin-top: 14px;
+}
+.category-groups h3,
+.category-detail-head small {
+  font-size: 0.77rem;
+  font-weight: 650;
+  color: var(--kind-color);
+}
+[data-kind='expense'] {
+  --kind-color: #9b304f;
+  --kind-bg: #fff0f4;
+}
+[data-kind='income'] {
+  --kind-color: #066348;
+  --kind-bg: #e8f7ee;
+}
+.category-groups h3 {
+  padding: 8px;
+  background: var(--kind-bg);
+  border-radius: 7px;
+}
+.category-groups button {
+  width: 100%;
+  justify-content: space-between;
+  padding: 7px 8px;
+  gap: 8px;
+  border-radius: 6px;
+  text-align: left;
+}
+.category-groups button span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.category-groups button[aria-pressed='true'] {
+  background: var(--kind-bg);
+  color: var(--kind-color);
+  font-weight: 650;
+}
+.category-detail {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+  align-content: start;
+}
+.category-detail-head,
+.category-dialog-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.category-detail-head > div {
+  margin-right: auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.category-dialog-heading {
+  padding: 20px 24px 0;
+}
+.category-results .configuration-category {
+  padding: 4px 0;
+}
